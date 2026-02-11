@@ -1,0 +1,47 @@
+.card {
+  width: 1707px;
+  height: 796px;
+
+  background: #0c0417;
+
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  color: #1ed760;
+  text-align: center;
+
+  
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.45);
+}
+
+.logo {
+  position: absolute;
+  top:50px;
+  left: 36px;
+  width: 139px;
+  height: auto;
+}
+
+.title {
+  font-size: 64px; 
+  font-weight: 800;
+  margin: 0;
+}
+
+.subtitle {
+  color:#1ED760;
+  font-size: 32px;
+  font-weight:700;
+  text-align: center;
+  max-width: 120px;   
+ margin: 25px 0 25px;     
+
+  line-height: 1.1;   
+  white-space: normal;
+}
+
+
